@@ -3,7 +3,7 @@ import React from 'react';
 const Contact = () => {
     return (
         <div>
-            contact
+            문의하기 페이지
         </div>
     );
 };

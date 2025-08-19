@@ -4,7 +4,8 @@ const Footer = () => {
     return (
         <>
             <footer>
-                <p>© 2024 My Company</p>
+                <hr />
+                <p>----- © 2025 My Study -----</p>
             </footer>
         </>
     );
